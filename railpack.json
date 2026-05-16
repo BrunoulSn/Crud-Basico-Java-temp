@@ -1,0 +1,6 @@
+{
+  "$schema": "https://schema.railpack.com",
+  "build": {
+    "command": "export JAVA_HOME=$(mise where java) && chmod +x mvnw && ./mvnw -DoutputFile=target/mvn-dependency-list.log -B -DskipTests clean dependency:list install -Pproduction"
+  }
+}
